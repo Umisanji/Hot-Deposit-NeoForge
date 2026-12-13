@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="hot_deposit"
+version="1.0.0"
+displayName="Hot Deposit"
+authors="Batma"
+description='''
+Allows quick-depositing matching items to nearby chests with a toggle key, matching Grounded mechanics.
+'''
+
+[[dependencies.hot_deposit]]
+modId="neoforge"
+mandatory=true
+versionRange="[21.1.65,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hot_deposit]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config = "hot_deposit.mixins.json"

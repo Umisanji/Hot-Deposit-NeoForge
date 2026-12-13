@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+*.launch
+
+# Minecraft / NeoForge
+run/
+runs/
+
+# OS & Java
+*.DS_Store
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr

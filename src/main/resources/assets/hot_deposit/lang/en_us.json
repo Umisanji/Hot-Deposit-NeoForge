@@ -1,0 +1,12 @@
+{
+  "gui.hot_deposit.icon.enabled": "§a✔",
+  "gui.hot_deposit.icon.disabled": "§c✖",
+  "gui.hot_deposit.tooltip.enabled": "Quick Deposit: Enabled (Click to disable)",
+  "gui.hot_deposit.tooltip.disabled": "Quick Deposit: Disabled (Click to enable)",
+  "gui.hot_deposit.status.enabled": "§a✔ Quick deposit enabled for this chest",
+  "gui.hot_deposit.status.disabled": "§c✖ Quick deposit disabled for this chest",
+  "message.hot_deposit.success": "§aDeposited %s items into nearby containers.",
+  "message.hot_deposit.no_items": "§cNo matching items found to deposit.",
+  "key.hot_deposit.deposit": "Quick Deposit",
+  "category.hot_deposit": "Hot Deposit"
+}

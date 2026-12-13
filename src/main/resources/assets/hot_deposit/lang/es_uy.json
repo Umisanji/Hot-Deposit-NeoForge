@@ -1,0 +1,12 @@
+{
+  "gui.hot_deposit.icon.enabled": "§a✔",
+  "gui.hot_deposit.icon.disabled": "§c✖",
+  "gui.hot_deposit.tooltip.enabled": "Depósito rápido: Activo (Clic para desactivar)",
+  "gui.hot_deposit.tooltip.disabled": "Depósito rápido: Desactivado (Clic para activar)",
+  "gui.hot_deposit.status.enabled": "§a✔ Depósito rápido activado para este cofre",
+  "gui.hot_deposit.status.disabled": "§c✖ Depósito rápido desactivado para este cofre",
+  "message.hot_deposit.success": "§aSe han depositado %s objetos en los contenedores cercanos.",
+  "message.hot_deposit.no_items": "§cNo se encontraron objetos coincidentes para depositar.",
+  "key.hot_deposit.deposit": "Depósito Rápido",
+  "category.hot_deposit": "Hot Deposit"
+}
